@@ -1,6 +1,10 @@
+<a href="https://ritish-jain.vercel.app"><img src="banner.webp" width="100%" alt="Ritish Jain, sewn in silk thread. Opens my portfolio."></a>
+
 # Hi, I'm Ritish Jain
 
 **SDE · Backend developer.** I like building software that is fast, dependable and simple to use, and I ship it so real people can use it every day.
+
+**[See my portfolio](https://ritish-jain.vercel.app)**. It's sewn from 14,000 stitches, and it will stitch your name too.
 
 ## What I've built
 
@@ -19,4 +23,4 @@
 
 ## Reach me
 
-[LinkedIn](https://www.linkedin.com/in/ritishjain/) · [ritishrtg@gmail.com](mailto:ritishrtg@gmail.com)
+[Portfolio](https://ritish-jain.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ritishjain/) · [ritishrtg@gmail.com](mailto:ritishrtg@gmail.com)
