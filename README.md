@@ -13,6 +13,7 @@
 | **[BhaktiSangrah](https://github.com/Ritish-Jain/BhaktiSangrah)** · [live](https://mybhaktisangrah.vercel.app) | 72 aartis, chalisas and mantras in Hindi and English, with meanings, voice, a jap counter and a daily reading counter. Works offline, no ads. | Node.js build, vanilla JS PWA, Vercel functions, GitHub API |
 | **[Spendly](https://github.com/Ritish-Jain/spendly)** · [live](https://spendly-nu-ruddy.vercel.app) | Daily spends and udhaar (money lent and borrowed) in one app. No login, works offline, data stays on the device. | TypeScript, PWA, Vercel |
 | **[S K Jain & Sons](https://github.com/Ritish-Jain/sk-jain-and-sons)** · [live](https://sk-jain-and-sons.vercel.app) | Website for a family business in Amritsar, built for local search. | React, Vite, Tailwind, TypeScript |
+| **[Ludo Dost](https://ludodost.vercel.app)** · [play](https://ludodost.vercel.app) | 3D Ludo for 2 to 6 players. Send a link to play with friends, share one device, or play the computer. No ads, no login. | Vanilla JS PWA, Node.js, Vercel functions, Redis |
 
 ### Smaller projects
 
