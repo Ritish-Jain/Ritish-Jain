@@ -14,6 +14,15 @@
 | **[Spendly](https://github.com/Ritish-Jain/spendly)** · [live](https://spendly-nu-ruddy.vercel.app) | Daily spends and udhaar (money lent and borrowed) in one app. No login, works offline, data stays on the device. | TypeScript, PWA, Vercel |
 | **[S K Jain & Sons](https://github.com/Ritish-Jain/sk-jain-and-sons)** · [live](https://sk-jain-and-sons.vercel.app) | Website for a family business in Amritsar, built for local search. | React, Vite, Tailwind, TypeScript |
 
+### Smaller projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| **[PaySwift QA](https://github.com/Ritish-Jain/payswift-qa-automation)** | Tests for a money transfer flow: 20 ways it can go wrong, run against a mock bank, plus Android UI tests run on a sample shopping app. | Python, pytest, Appium, GitHub Actions |
+| **[Shaurya](https://github.com/Ritish-Jain/Shaurya-Assistant)** | Home assistant that takes typed or spoken commands and switches a light and a fan. Comes with a pretend board, so you can try it without hardware. | Python, SQLite, ESP8266 firmware |
+| **[Security alert](https://github.com/Ritish-Jain/security-alert)** | Watches a camera, saves a clip when something moves and can message your phone. Built to ignore a noisy picture and the lights going off. | Python, OpenCV |
+| **[Phulkari memory](https://github.com/Ritish-Jain/memorygame)** · [play](https://ritish-jain.github.io/memorygame/) | Memory game with tiles drawn like Punjabi embroidery, and a new deck every day. | HTML, CSS and JavaScript, no packages |
+
 ## Tech
 
 - **Languages:** Java, JavaScript, TypeScript, Python
